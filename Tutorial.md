@@ -97,12 +97,10 @@ $ ./a.out
 By feeding inputs `1`, `2`, `3`..., you will see same output with former illustration.
 
 ## Make more nontrivial example (digital clock)
-Let's make a digital clock application such as:
+Let's make a digital clock application.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Fah2iJAaouo" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-[https://youtu.be/Fah2iJAaouo](https://youtu.be/Fah2iJAaouo)
-
-(More detailed application-spec is [here](https://github.com/psg-titech/emfrp/tree/develop/examples/LCDClock).)
+* [Video](https://youtu.be/Fah2iJAaouo)
+* [Source](https://github.com/psg-titech/emfrp/tree/develop/examples/LCDClock)
 
 In the following explanation, if you have any questions about Emfrp's syntax, see [Emfrp documentation](https://github.com/psg-titech/emfrp/wiki/EmfrpDoc).
 
