@@ -22,7 +22,7 @@ Their entities are also allocated on *Global Allocation Area*.
 Entities of Emfrp's objects are allocated here.
 The decision of one object's life and death is done by the algorithm similar to Mark and Sweep GC algorithm.
 The necessary size of GAA can be statically decided by program's lexical tokens.
-A summary of how to decide the size of GAA is shown in [here](https://github.com/sawaken/emfrp/wiki/Compile#allocation-for-data-types).
+A summary of how to decide the size of GAA is shown in [here](https://github.com/psg-titech/emfrp/wiki/Compile#allocation-for-data-types).
 
 ## About Speed (Time-complexity)
 
