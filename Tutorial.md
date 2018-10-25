@@ -99,12 +99,12 @@ By feeding inputs `1`, `2`, `3`..., you will see same output with former illustr
 ## Make more nontrivial example (digital clock)
 Let's make a digital clock application such as:
 
-<iframe width="350" height="600" src="https://www.youtube.com/embed/Fah2iJAaouo" frameborder="0" allowfullscreen></iframe>
-[https://www.youtube.com/watch?v=Fah2iJAaouo](https://www.youtube.com/watch?v=Fah2iJAaouo)
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Fah2iJAaouo" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+[https://youtu.be/Fah2iJAaouo](https://youtu.be/Fah2iJAaouo)
 
-(More detailed application-spec is [here](https://github.com/sawaken/emfrp/tree/develop/examples/LCDClock).)
+(More detailed application-spec is [here](https://github.com/psg-titech/emfrp/tree/develop/examples/LCDClock).)
 
-In the following explanation, if you have any questions about Emfrp's syntax, see [Emfrp documentation](https://github.com/sawaken/emfrp/wiki/EmfrpDoc).
+In the following explanation, if you have any questions about Emfrp's syntax, see [Emfrp documentation](https://github.com/psg-titech/emfrp/wiki/EmfrpDoc).
 
 At first, define module's IO.
 ```
